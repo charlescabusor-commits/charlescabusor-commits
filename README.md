@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Charles 👋
 
-<!--
-**charlescabusor-commits/charlescabusor-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student who loves learning about technology and creativity.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Building my portfolio website
+- Learning HTML, CSS, and Java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Skills
+HTML • CSS • Java
+
+## My Portfolio
+[Visit my website](https://charlescabusor-commits.github.io/)
